@@ -1,0 +1,11 @@
+@PACKAGE_INIT@
+
+# The exported targets from install(TARGETS ... EXPORT ...)
+include("${CMAKE_CURRENT_LIST_DIR}/EnumStringifierTargets.cmake")
+
+# Where our scripts live in the *install tree*
+set(EnumStringifier_SCRIPTS_DIR "${CMAKE_CURRENT_LIST_DIR}/scripts")
+
+# Make the public CMake API (functions) available to consumers.
+# This file should define your functions like enumstringifier_generate(...).
+include("${CMAKE_CURRENT_LIST_DIR}/EnumStringifier.cmake")
